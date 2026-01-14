@@ -1,0 +1,4 @@
+netstat -ano | findstr :1024
+netstat -ano | findstr :5000
+
+taskkill /PID <PID> /F
